@@ -9,7 +9,7 @@ tags: ["documentation", "how-to-guides", "citations", "word", "docx", "customer-
 domains: ["platform-operations"]
 integrations: ["Tenable"]
 date_added: 2026-12-15
-contribution_agreement_date: TO_BE_CONFIRMED
+contribution_agreement_date: 2026-12-15T08:19:00Z
 works_with_tenable_hexa_mcp: false
 compatible_platforms: ["Claude Desktop", "Claude Cowork"]
 invocation: "Name the skill in your request, for example: Use tenable-customer-doc to build a step-by-step guide for installing a Nessus Agent on Windows."
